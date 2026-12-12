@@ -1,0 +1,10 @@
+{
+  "model_type": "LogisticRegression-Avazu-Criteo-H3",
+  "n_samples": 40000,
+  "positive_rate": 0.2004,
+  "val_roc_auc": 0.6146,
+  "val_log_loss": 0.4875,
+  "feature_dim": 269,
+  "train_seconds": 9.34,
+  "weights_path": "C:\\Users\\darsh\\OneDrive\\Desktop\\new\\ai_model\\artifacts\\ctr_weights.npz"
+}
